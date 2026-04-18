@@ -161,8 +161,8 @@ const Navbar = () => {
     )}>
       <div className="container mx-auto px-6 flex justify-between items-center">
         <a href="#" className="flex items-center gap-2 group">
-          <span className="text-xl font-extrabold tracking-tighter bg-gradient-to-r from-primary-cyan to-accent-purple bg-clip-text text-transparent uppercase">
-            AQB.DATA
+          <span className="text-lg md:text-xl font-extrabold tracking-tighter bg-gradient-to-r from-primary-cyan to-accent-purple bg-clip-text text-transparent uppercase">
+            Abdul Qadoos Bhatti
           </span>
         </a>
 
@@ -261,17 +261,17 @@ const HeroSection = () => {
           </h1>
           <div className="text-2xl md:text-3xl font-medium text-gray-300 mb-8 min-h-[1.5em]">
             I am a <Typewriter texts={[
+              "Backend Development",
+              "Node.js Developer",
+              "Computer Science Teacher",
               "Power BI Developer",
               "Data Analyst",
-              "Python Enthusiast",
-              "CS Graduate",
-              "Backend Developer",
               "Problem Solver"
             ]} />
           </div>
           <p className="text-text-dim text-lg mb-10 max-w-xl">
             Power BI Developer & Data Analyst dedicated to transforming raw data into meaningful insights. 
-            Specialize in Python automation and backend architecture.
+            Specialize in Python automation, backend architecture with Node.js, and guiding future tech innovators.
           </p>
           <div className="flex flex-wrap gap-4">
             <a href="#projects" className="px-8 py-3.5 bg-primary-cyan text-black font-bold rounded-lg shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:scale-[1.02] transition-transform">
@@ -343,15 +343,15 @@ const AboutSection = () => {
             </h2>
             <div className="space-y-6 text-text-dim text-[1rem] leading-relaxed">
               <p>
-                I'm <span className="text-white font-semibold">Abdul Qadoos Bhatti</span> from Jhang, Punjab, Pakistan — a dedicated 
-                Python developer and data analyst focused on transforming raw data into meaningful insights.
+                I'm <span className="text-white font-semibold">Abdul Qadoos Bhatti</span> from Clifton, Karachi — a dedicated 
+                backend and Node.js developer, data analyst, and passionate computer science teacher.
               </p>
               <p>
                 Currently completing my <span className="text-primary-cyan font-medium">BS in Computer Science</span> at GCU Faisalabad 
                 with an exceptional <span className="text-white font-bold">CGPA of 3.89</span>. 
               </p>
               <p>
-                Beyond code, I specialize in Power BI, Python (Pandas, Matplotlib), MySQL, and full-stack systems using Node.js.
+                Beyond code, I specialize in full-stack backend systems using Node.js, Data Analysis with Power BI and Python, and technical mentoring.
               </p>
             </div>
 
@@ -388,7 +388,7 @@ const AboutSection = () => {
                 </li>
                 <li className="flex justify-between border-b border-white/5 pb-2">
                   <span className="text-text-dim text-sm">Region</span>
-                  <span className="text-white text-sm">Jhang, Punjab, PK</span>
+                  <span className="text-white text-sm">Clifton, Karachi</span>
                 </li>
               </ul>
             </div>
@@ -544,14 +544,14 @@ const ProjectsSection = () => {
         </div>
 
         <motion.div 
-          className="grid md:grid-cols-2 lg:grid-cols-2 gap-10"
+          className="flex overflow-x-auto gap-8 pb-8 snap-x snap-mandatory hide-scrollbar"
           layout
         >
           {filteredProjects.map((project, idx) => (
             <motion.div
               layout
               key={project.title}
-              className="group relative h-[400px] rounded-3xl overflow-hidden glass border-white/5 hover:border-primary-cyan/50 transition-colors"
+              className="group relative min-w-[320px] md:min-w-[450px] h-[400px] snap-center rounded-3xl overflow-hidden glass border-white/5 hover:border-primary-cyan/50 transition-colors shrink-0"
               initial={{ opacity: 0, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
@@ -563,7 +563,7 @@ const ProjectsSection = () => {
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                 referrerPolicy="no-referrer"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-dark-bg via-dark-bg/40 to-transparent p-10 flex flex-col justify-end translate-y-8 group-hover:translate-y-0 transition-transform">
+              <div className="absolute inset-0 bg-gradient-to-t from-dark-bg via-dark-bg/40 to-transparent p-10 flex flex-col justify-end transition-transform">
                 <div className="space-y-4">
                   <div className="flex gap-2">
                     {project.tags.map(tag => (
@@ -573,10 +573,13 @@ const ProjectsSection = () => {
                     ))}
                   </div>
                   <h3 className="text-2xl font-display font-bold">{project.title}</h3>
-                  <p className="text-gray-300 text-sm line-clamp-2">{project.desc}</p>
+                  <p className="text-gray-300 text-sm line-clamp-3">{project.desc}</p>
+                  <p className="text-gray-300 text-[0.75rem] opacity-0 group-hover:opacity-100 transition-opacity duration-300 mt-2">
+                    * Interactive demonstration and repository analysis details available. Click for more info.
+                  </p>
                   <div className="pt-4 flex gap-4">
                     <button className="flex items-center gap-2 text-sm font-bold text-primary-cyan group/btn">
-                      View Project <ChevronRight size={16} className="group-hover/btn:translate-x-1 transition-transform" />
+                      Check Details <ChevronRight size={16} className="group-hover/btn:translate-x-1 transition-transform" />
                     </button>
                     <a href="#" className="p-2 rounded-full glass hover:text-primary-cyan transition-colors">
                       <Github size={18} />
@@ -757,7 +760,7 @@ const ContactSection = () => {
                 </div>
                 <div>
                   <p className="text-[0.65rem] text-text-dim uppercase tracking-widest font-bold mb-1">Comms Node</p>
-                  <p className="text-lg font-bold">+92 312 7274221</p>
+                  <p className="text-lg font-bold">+92 345 4799405</p>
                 </div>
               </div>
             </div>
@@ -772,11 +775,11 @@ const ContactSection = () => {
             <div className="grid md:grid-cols-2 gap-6">
               <div className="space-y-2">
                 <label className="text-[0.7rem] font-bold text-text-dim uppercase tracking-widest px-1">Full Name</label>
-                <input type="text" className="w-full bg-black/40 border border-white/10 rounded-lg px-5 py-4 focus:outline-none focus:border-primary-cyan transition-colors text-sm" placeholder="John Doe" />
+                <input type="text" className="w-full bg-black/40 border border-white/10 rounded-lg px-5 py-4 focus:outline-none focus:border-primary-cyan transition-colors text-sm" placeholder="Abdul Qadoos Bhatti" />
               </div>
               <div className="space-y-2">
                 <label className="text-[0.7rem] font-bold text-text-dim uppercase tracking-widest px-1">Email Endpoint</label>
-                <input type="email" className="w-full bg-black/40 border border-white/10 rounded-lg px-5 py-4 focus:outline-none focus:border-primary-cyan transition-colors text-sm" placeholder="john@example.com" />
+                <input type="email" className="w-full bg-black/40 border border-white/10 rounded-lg px-5 py-4 focus:outline-none focus:border-primary-cyan transition-colors text-sm" placeholder="abdulqadoosbhatti861@gmail.com" />
               </div>
             </div>
             <div className="space-y-2">
@@ -797,8 +800,8 @@ const Footer = () => (
   <footer className="py-12 border-t border-border-cyan">
     <div className="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
       <div className="flex items-center gap-4">
-        <span className="text-lg font-extrabold tracking-tighter bg-gradient-to-r from-primary-cyan to-accent-purple bg-clip-text text-transparent uppercase">
-          AQB.DATA
+        <span className="text-lg md:text-xl font-extrabold tracking-tighter bg-gradient-to-r from-primary-cyan to-accent-purple bg-clip-text text-transparent uppercase">
+          Abdul Qadoos Bhatti
         </span>
         <div className="text-[0.75rem] text-text-dim font-medium ml-4">
           © 2026 Abdul Qadoos Bhatti. System Version 2.0
@@ -806,11 +809,15 @@ const Footer = () => (
       </div>
       
       <div className="flex gap-4">
-        {[Github, Linkedin, Mail].map((Icon, idx) => (
-          <a key={idx} href="#" className="w-10 h-10 rounded-lg bg-white/[0.03] border border-border-cyan flex items-center justify-center text-text-dim hover:text-primary-cyan hover:border-primary-cyan transition-all">
-            <Icon size={18} />
-          </a>
-        ))}
+        <a href="https://github.com/abdulqadoos861" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-lg bg-white/[0.03] border border-border-cyan flex items-center justify-center text-text-dim hover:text-primary-cyan hover:border-primary-cyan transition-all">
+          <Github size={18} />
+        </a>
+        <a href="https://www.linkedin.com/in/abdulqadoosbhattii/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-lg bg-white/[0.03] border border-border-cyan flex items-center justify-center text-text-dim hover:text-primary-cyan hover:border-primary-cyan transition-all">
+          <Linkedin size={18} />
+        </a>
+        <a href="mailto:abdulqadoosbhatti861@gmail.com" className="w-10 h-10 rounded-lg bg-white/[0.03] border border-border-cyan flex items-center justify-center text-text-dim hover:text-primary-cyan hover:border-primary-cyan transition-all">
+          <Mail size={18} />
+        </a>
       </div>
     </div>
   </footer>
